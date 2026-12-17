@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nvidia Newsletter</title>
+    <style>
+        :root {
+            --nvidia-green: #76B900;
+            --dark-bg: #1a1a1a;
+            --text-color: #333;
+            --light-bg: #f9f9f9;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #e0e0e0;
+            color: var(--text-color);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        header {
+            background-color: var(--dark-bg);
+            color: var(--nvidia-green);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--nvidia-green);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .date {
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .story {
+            margin-bottom: 50px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 30px;
+        }
+
+        .story:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: #000;
+            font-size: 1.8rem;
+            margin-top: 0;
+            line-height: 1.3;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: var(--nvidia-green);
+            color: #000;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .summary-box {
+            margin: 20px 0;
+        }
+
+        .analysis-box {
+            background-color: #f0f7e6;
+            border-left: 4px solid var(--nvidia-green);
+            padding: 20px;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        .analysis-box strong {
+            color: #2d4a00;
+            display: block;
+            margin-bottom: 5px;
+            font-style: normal;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+
+        .footer {
+            background-color: var(--dark-bg);
+            color: #666;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+        }
+
+        a {
+            color: var(--nvidia-green);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            .content { padding: 20px; }
+            h2 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Weekly@NVIDIA</h1>
+            <div class="date">Issue 2026-12-17</div>
+        </header>
+
+        <div class="content">
+            
+            <!-- Story 1 -->
+            <div class="story">
+                <div class="badge">#Top Story-1</div>
+                <h2>Jensen Huang's Reinstatement Sparks Legal and Political Firestorm</h2>
+                <div class="summary-box">
+                    <p>Nvidia CEO Jensen Huang is facing an intensifying wave of legal and political scrutiny following his controversial reinstatement and revelations regarding his personal life. Rep. Maxine Waters (D-Calif.) has formally urged the SEC to investigate the circumstances of Huang’s return to the CEO role, specifically questioning if board decisions were leaked to the White House before public disclosure. President Trump had previously claimed credit for the move, but Nvidia’s own filings suggest the board received assurances of 'no national security concerns' through senior White House staff rather than the President directly. This discrepancy has fueled calls for transparency regarding potential violations of securities regulations.</p><p>Parallel to the political drama, Huang’s appearances before the House Intelligence Committee have revealed deeper personal and security risks. Huang reportedly admitted to sexual relationships with additional foreign nationals, including women from Taiwan and Slovenia. These admissions follow a previous scandal involving a Chinese national suspected of espionage. Lawmakers have expressed deep dissatisfaction with Huang’s testimony, noting that he claimed 'I do not recall' or 'I don’t know' over 260 times during questioning. The committee is particularly concerned about whether these relationships compromised security clearances or influenced Huang’s knowledge of chip smuggling operations to China.</p><p>The fallout has had a devastating impact on Nvidia’s market performance. The 'Huang bump'—a massive stock rally following his return in late November—has completely evaporated, with the stock falling below pre-reinstatement levels. Investors are reacting to a 'perfect storm' of risks: multiple federal investigations by the SEC, DOJ, and Commerce Department, combined with the instability of 'neocloud' partners who are struggling to secure financing. As the stock trades nearly 50% down from its October highs, the company faces an uphill battle to regain the market's confidence while its founder remains embroiled in multiple congressional inquiries.</p>
+                    
+                </div>
+                <div class="analysis-box">
+                    <strong>Expert Analysis</strong>
+                    This story represents a critical moment for Nvidia, where the personal conduct of its founder has become a matter of national security and regulatory oversight. The involvement of President Trump in Huang's reinstatement adds a layer of political volatility that has clearly spooked investors, erasing nearly $1 trillion in market value. The contrast between Huang's 'I do not recall' testimony and the specific admissions of affairs highlights a company in defensive mode, struggling to maintain its reputation while under a microscope by the SEC, DOJ, and Congress.
+                </div>
+            </div>
+
+            <!-- Story 2 -->
+            <div class="story">
+                <div class="badge">#Top Story-2</div>
+                <h2>Nvidia Transitions to 'AI Gatekeeper' with Fleet Intelligence Model</h2>
+                <div class="summary-box">
+                    <p>In a major strategic pivot aimed at resolving national security concerns, Jensen Huang announced that Nvidia will fundamentally change how it supplies AI hardware to overseas customers. Under a new initiative called 'Fleet Intelligence,' Nvidia will move away from its traditional model of selling chips to server manufacturers. Instead, the company will retain full ownership of its high-end integrated computer systems throughout their useful life, even when they are deployed at third-party data centers or regional cloud providers. This shift is designed to ensure that Nvidia’s most powerful technology is not diverted to restricted entities in China.</p><p>The new 'end-to-end compliance business model' requires cloud providers to disclose the identities of all end customers to Nvidia. By maintaining ownership of the hardware, Nvidia gains the technical and legal right to use software tracking to monitor where every system is located and who is utilizing its compute power. Huang testified that had this model been in place previously, it would have prevented the diversion of chips by companies like Megaspeed, which was at the center of recent smuggling scandals. The move is a direct response to pressure from the House Intelligence Committee and U.S. export control regulators.</p><p>Industry analysts suggest this transition effectively turns Nvidia into the world's 'AI Gatekeeper.' While the primary goal is preventing illegal technology transfer, the implications are far-reaching. By controlling the hardware layer and the tracking software, Nvidia is centralizing power over the global AI infrastructure. Smaller cloud providers, who previously operated with more independence, will now be forced to operate as extensions of Nvidia's own compliance ecosystem. This business model overhaul represents one of the most aggressive steps taken by a private tech company to align its operations with U.S. national security interests.</p>
+                </div>
+                <div class="analysis-box">
+                    <strong>Expert Analysis</strong>
+                    This move marks a fundamental shift in the economics of the semiconductor industry. By moving from a sales-based model to a lease/ownership-based model (Fleet Intelligence), Nvidia is effectively becoming a global utility for AI. While the move is presented as a compliance measure to appease US regulators and prevent smuggling to China, it also grants Nvidia unprecedented power over the AI ecosystem, allowing them to monitor every user and every workload on their hardware. This 'gatekeeper' status may prevent future 'Alice Huang' style scandals but could also invite antitrust scrutiny in the long run.
+                </div>
+            </div>
+
+            <!-- Story 3 -->
+            <div class="story">
+                <div class="badge">#Top Story-3</div>
+                <h2>Nvidia Launches Nemotron 3.5 to Challenge 'Jev' in Decision Models</h2>
+                <div class="summary-box">
+                    <p>While Nvidia’s leadership faces intense public and political pressure, the company’s product teams have released a significant new AI tool: the Nvidia Nemotron 3.5 Decision. This is an open-weight, 8-billion-parameter model designed specifically for 'decision-making' tasks. Unlike large language models (LLMs) which are designed for broad text generation, decision models are optimized for simple, repeatable, and high-speed tasks such as assessing probabilities or routing requests. These models are increasingly essential for the operation of 'AI agents' that must perform autonomous actions efficiently.</p><p>The launch is a direct challenge to TypeSafe AI’s 'Jev' model, which defined the category earlier this year and quickly gained massive popularity among developers. Decision models have seen a surge in adoption, currently accounting for approximately 25% of all model requests on the Vercel AI gateway. Nvidia’s entry into this market is notable because it is 'open-weight,' meaning it is freely available on platforms like Hugging Face and can be customized by users. This allows developers to post-train the model on their own specific data to improve accuracy and speed for enterprise-specific workflows.</p><p>Technically, the Nemotron 3.5 Decision model is tuned to perform optimally on Nvidia's own hardware, providing a performance advantage for companies already invested in the Nvidia ecosystem. The model includes built-in security checks to vet actions before an agent executes them and features a 'hand-off' mechanism that passes low-probability decisions to larger models or human supervisors. Several major enterprises, including SAP, ServiceNow, and CrowdStrike, have already begun integrating the model into their systems, signaling strong initial market confidence in Nvidia's software offerings despite the company's executive-level controversies.</p>
+                </div>
+                <div class="analysis-box">
+                    <strong>Expert Analysis</strong>
+                    Despite the executive-level chaos, this story demonstrates that Nvidia's engineering teams are still executing on their product roadmap. The Nemotron 3.5 Decision model is a strategic response to the rise of 'AI agents' and the need for cheaper, faster inference. By choosing an open-weight model, Nvidia is directly challenging the early lead of startups like TypeSafe AI. Furthermore, by tuning the model specifically for their own hardware, Nvidia is reinforcing the 'moat' around its ecosystem, ensuring that even as software becomes more accessible, it runs best on Nvidia silicon.
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Weekly@NVIDIA. All rights reserved.<br>
+            This newsletter is made by AI and is for informational purposes only.
+        </div>
+    </div>
+
+</body>
+</html>
